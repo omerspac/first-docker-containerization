@@ -24,22 +24,30 @@ The goal was to understand how Docker works by **creating images** and **running
 
 ## ⚙️ Run FastAPI Container
 ```bash
-docker build -t fastapi-app ./fastapi-docker
-docker run -d -p 8000:8000 fastapi-app
+docker build -t fastapi-docker .
+docker run -p 8000:8000 --name fastapi-app fastapi-docker 
 ```
 
-## Access the API At:
+### Access the API At:
 ```bash
 http://localhost:8000
 ```
 
 ## ⚙️ Run NextJS Container
 ```bash
-docker build -t fastapi-app ./nextjs-docker
-docker run -d -p 8000:8000 nextjs-app
+docker build -t nextjs-docker .
+docker run -p 3000:3000 --name nextjs-app nextjs-docker
 ```
 
-## Access the App At:
+### Access the App At:
 ```bash
 http://localhost:3000
 ```
+
+---
+
+## Image
+![alt text](image.png)
+
+## Container
+![alt text](image-1.png)
