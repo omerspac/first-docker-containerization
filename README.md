@@ -1,4 +1,4 @@
-# 🚀 First Time Exploring Docker
+# 🚀 Exploring Docker
 
 This repository documents my **first hands-on experience with Docker**.  
 The goal was to understand how Docker works by **creating images** and **running containers** for both a backend and a frontend application.
